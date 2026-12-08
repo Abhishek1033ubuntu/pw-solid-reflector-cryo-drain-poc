@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "pw-solid-reflector-cryo-drain-poc: Petawatt Laser Solid Reflector and Cryo Thermal Drain Proof-of-Concept Specification"
+message: "If you reference or build upon this simulated proof-of-concept specification, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Abhishek"
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/pw-solid-reflector-cryo-drain-poc"
+url: "https://github.com/Abhishek1033ubuntu"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: "MIT"
+abstract: >
+  Research-based simulated proof-of-concept (POC) physical performance model
+  and design specification for petawatt and high-energy laser solid optical
+  reflectors and cryo thermal drains. Evaluates W-15Cu, Mo-20Cu, and W-25Re
+  candidate alloys coupled to sub-surface N-spike arrays, boundary-matched
+  diamond heat spreaders, pre-cooled condensers, convective heat exchangers
+  (HX0-HX5), and near-blackbody radiative sinks under optical bowing
+  (<= 1.5 um) and thermal integrity constraints. Developed in Python/Colab
+  with collaborative AI support from Team Gemini AI.
+keywords:
+  - petawatt laser reflector
+  - thermal bowing
+  - cryo thermal drain
+  - W-15Cu
+  - Mo-20Cu
+  - W-25Re
+  - diamond heat spreader
+  - proof of concept
