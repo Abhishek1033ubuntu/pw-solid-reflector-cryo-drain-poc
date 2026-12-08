@@ -7,7 +7,8 @@
 [![Alloys](https://img.shields.io/badge/Alloys-W--15Cu%20%7C%20Mo--20Cu%20%7C%20W--25Re-4B5563)]()
 [![Bow Limit](https://img.shields.io/badge/Bow%20Limit-%3C%3D%201.5%20um-0F766E)]()
 [![Python](https://img.shields.io/badge/Simulation-Python%20%2F%20Colab-3776AB?logo=python&logoColor=white)]()
-[![Collaboration](https://img.shields.io/badge/AI%20Collaboration-Team%20Gemini%20AI-4285F4?logo=google&logoColor=white)]()
+[![Collaboration](https://img.shields.io/badge/AI%20Collaboration-Team%20Gemini%20AI-4285F4?logo=google&logoColor=white)]()  
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24981934-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24981934)  
 
 **Author:** Abhishek Singh (`ORCID: https://orcid.org/0009-0004-6913-096X` | `GitHub: https://github.com/Abhishek1033ubuntu`)  
 **Collaborative AI Support:** Team Gemini AI  
