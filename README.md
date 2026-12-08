@@ -66,3 +66,12 @@ All simulations in this POC are executed in **Python / Google Colab** using a co
 * [`SPECS.md`](./SPECS.md) — Focused parameter baseline, alloy properties, governing equations, and pass/fail acceptance criteria.
 * [`ITERATIONS.md`](./ITERATIONS.md) — Full challenge-to-mitigation engineering case study, multiphysics POC evaluation, Team Gemini AI collaboration record, and international reference links.
 * [`References.md`](./References.md) — Detailed literature mappings are withheld on public GitHub pages for intellectual property protection and can be provided upon request.
+
+---
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
