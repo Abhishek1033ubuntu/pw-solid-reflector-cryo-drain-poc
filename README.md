@@ -67,6 +67,26 @@ All simulations in this POC are executed in **Python / Google Colab** using a co
 * [`ITERATIONS.md`](./ITERATIONS.md) — Full challenge-to-mitigation engineering case study, multiphysics POC evaluation, Team Gemini AI collaboration record, and international reference links.
 * [`References.md`](./References.md) — Detailed literature mappings are withheld on public GitHub pages for intellectual property protection and can be provided upon request.
 
+```
+pw-solid-reflector-cryo-drain-poc/
+├── plots/                           # Visualization outputs & HX0–HX5 summary charts
+├── sims/
+│   ├── boundary_matching_sweep.py   # 1.0x–10.0x m1/m2 symmetric & asymmetric sweep
+│   ├── burst_bowing_sweep.py        # 200-burst repetition & instantaneous post-burst bowing
+│   ├── combined_high_load_check.py  # 600 J (35 mm) high-load operating point verification
+│   ├── condenser_fluence_stress.py  # Condenser capacity/sink & 8 mm / 50 nm fluence stress tests
+│   ├── hx_sizing_sweep.py           # HX0–HX5 convective h & area enhancement sweep
+│   ├── plot_hx0_hx5_sweep.py        # Two-panel Matplotlib script for drain power & HX share
+│   ├── spike_geometry_sweep.py      # N-spike count, height & cross-section sweep
+│   └── stack_thickness_sweep.py     # 2–30 mm structural stack thickness bowing sweep
+├── CITATION.cff                     # Author metadata, ORCID & Team Gemini AI collaboration credit
+├── ITERATIONS.md                    # Step-by-step challenge-to-mitigation log & reference links
+├── LICENSE                          # MIT License
+├── README.md                        # Overview, badges, key findings & repository guide
+├── References.md                    # IP-protected placeholder (full citations on request)
+├── SPECS.md                         # Parameter baseline, alloy properties & pass/fail limits
+└── config_specs.py                  # Single-source-of-truth baseline parameters & alloy specs
+```
 ---
 
 ## ⚡ Support
